@@ -1,8 +1,4 @@
 ## Practices
-* **Mid October-end of October**
-  * Off ice: Sunday, Monday, Wednesday
-
-* **End of October-End of February**
   * Off ice: Monday, Wednesday
   * On ice: Tuesday, Thursday
 
