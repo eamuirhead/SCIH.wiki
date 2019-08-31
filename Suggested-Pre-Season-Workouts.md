@@ -6,7 +6,8 @@ The captains record all of our off-ice workouts in a google doc that is shared w
 
 [Off Ice 2018-2019](https://github.com/eamuirhead/SCIH/raw/master/SCIH%20Off%20Ice%20Practice%20Plan%202018-2019.pdf)
 
-Those are long hard to follow, so here's a much shorter compilation of our suggestions to better direct your workouts for the next 1.5-2 months leading up to the season. This document is adapted from our Summer 2017 workout plan
+Those are long hard to follow, so here's a much shorter compilation of our suggestions to better direct your workouts for the next 1.5-2 months leading up to the season. This document is adapted from our Summer 2017 workout plan.
+
 [Workout Suggestions](https://github.com/eamuirhead/SCIH/raw/master/Summer2017Workout.pdf)
 
 If you have more thoughts or questions, don't hesitate to reach out to your captains. We love hearing from you!
