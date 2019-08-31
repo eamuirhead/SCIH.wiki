@@ -7,7 +7,7 @@
 ## Games
 
 Our tentative schedule for this season:
-![](https://calendar.google.com/calendar/b/1?cid=c21pdGguZWR1X2k0M3Q0c2U2cG5pNnRqN291M3ZjYTIydnJjQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20)
+[Schedule ](https://calendar.google.com/calendar/b/1?cid=c21pdGguZWR1X2k0M3Q0c2U2cG5pNnRqN291M3ZjYTIydnJjQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20)
 
 Typically, we have one game on the weekend, sometimes two. For reference, here's the game schedule from the 2018-2019 season.
 
