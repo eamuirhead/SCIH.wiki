@@ -1,4 +1,4 @@
-We encourage all of our players and perspective players to work on their physical fitness prior to the start of the season in October. Many of you are already wonderful runners, lifers, rowers, ect. But if you're ever feeling stuck or just looking for some ways to diversify your workouts, we have wonderful resources right here!
+We encourage all of our players and prospective players to work on their physical fitness prior to the start of the season in October. Many of you are already wonderful runners, lifers, rowers, ect. But if you're ever feeling stuck or just looking for some ways to diversify your workouts, we have wonderful resources right here!
 
 The captains record all of our off-ice workouts in a google doc that is shared with the entire team. I've attached the full versions from the 2017-2018 and 2018-2019 seasons.
 
